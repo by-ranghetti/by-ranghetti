@@ -1,6 +1,4 @@
-## turtwig baterista ✠
-
-<img width="500" height="375" alt="aa1ca2d47756fe32a3fe972f42e441b0" src="https://github.com/user-attachments/assets/6019fe81-8da7-4d42-944b-cc1d6b1df5e6" />
+<img width="300" height="175" alt="aa1ca2d47756fe32a3fe972f42e441b0" src="https://github.com/user-attachments/assets/6019fe81-8da7-4d42-944b-cc1d6b1df5e6" />
 
 <!--
 **by-ranghetti/by-ranghetti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
