@@ -1,5 +1,5 @@
 
-<img width="300" height="275" alt="aa1ca2d47756fe32a3fe972f42e441b0" src="https://github.com/user-attachments/assets/6019fe81-8da7-4d42-944b-cc1d6b1df5e6" />
+<img width="400" height="275" alt="aa1ca2d47756fe32a3fe972f42e441b0" src="https://github.com/user-attachments/assets/6019fe81-8da7-4d42-944b-cc1d6b1df5e6" />
 
 <div>
 <a href = "mailto:leonardoranghettineto@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
